@@ -38,7 +38,8 @@ iframe {
 }
 
 :focus-visible {
-  outline: 3px solid #e4a55f;
+  outline: 3px solid #fff;
+  box-shadow: 0 0 0 6px #0b2435;
 }
 
 [hidden] {
