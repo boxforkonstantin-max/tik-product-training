@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="yandex" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="description" content="Живая витрина страниц Учебного центра ТИК для визуальной проверки и демонстрации">
+  <title>Витрина экранов · Учебный центр ТИК</title>
+  <link rel="stylesheet" href="showcase.css">
+  <script src="showcase.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="showcase/#screens">К витрине экранов</a>
+
+  <header class="showcase-header">
+    <div class="wrap">
+      <div class="topline">
+        <a class="brand" href="index.html">
+          <span class="brandmark" aria-hidden="true">ТИК</span>
+          <span>Учебный центр</span>
+        </a>
+        <span class="utility-label">Служебная витрина · 01.12.2026</span>
+      </div>
+
+      <div class="intro">
+        <div>
+          <p class="eyebrow">Все страницы в одном месте</p>
+          <h1>Витрина экранов</h1>
+          <p class="lead">Девять настоящих страниц собраны по рабочим разделам. Внутри превью можно переходить по ссылкам, пользоваться поиском и формами — витрина остаётся на месте.</p>
+        </div>
+        <dl class="facts" aria-label="Состав витрины">
+          <div><dt>09</dt><dd>живых страниц</dd></div>
+          <div><dt>03</dt><dd>рабочих раздела</dd></div>
+          <div><dt>02</dt><dd>контрольных viewport</dd></div>
+        </dl>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls" aria-label="Настройки витрины">
+    <div class="wrap controls__inner">
+      <div class="control-group" aria-label="Фильтр разделов">
+        <span class="control-label">Раздел</span>
+        <button type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" data-filter="overview" aria-pressed="false">Обзор</button>
+        <button type="button" data-filter="product" aria-pressed="false">Методички</button>
+        <button type="button" data-filter="sales" aria-pressed="false">Продажи</button>
+      </div>
+      <div class="control-group" aria-label="Размер экрана">
+        <span class="control-label">Viewport</span>
+        <button type="button" data-viewport="desktop" aria-pressed="true">1280 × 800</button>
+        <button type="button" data-viewport="mobile" aria-pressed="false">390 × 844</button>
+      </div>
+      <p class="screen-status" id="screenStatus" aria-live="polite">Показаны 9 экранов</p>
+    </div>
+  </div>
+
+  <main class="wrap" id="screens">
+    <p class="usage-note">Страницы подгружаются по мере прокрутки. Кнопка «Сбросить» возвращает каждый экран к исходному адресу.</p>
+
+    <section class="showcase-section" data-group="overview" aria-labelledby="overview-title">
+      <header class="section-heading">
+        <span class="section-number">01</span>
+        <div>
+          <h2 id="overview-title">Обзор</h2>
+          <p>Два входа в учебный центр: рабочий справочник по 12 товарным группам и последовательная программа обучения.</p>
+        </div>
+      </header>
+
+      <div class="screen-grid">
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">01</span>
+            <div>
+              <h3>Товарный справочник</h3>
+              <p>12 групп, фильтры, поиск и карточка передачи запроса инженеру.</p>
+              <code>index.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружается товарный справочник…</div>
+            <iframe title="Товарный справочник Учебного центра ТИК" data-src="index.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups" allow="clipboard-write"></iframe>
+          </div>
+        </article>
+
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">02</span>
+            <div>
+              <h3>Оглавление курса</h3>
+              <p>Шесть методичек и единый порядок прохождения программы.</p>
+              <code>articles/index.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружается оглавление курса…</div>
+            <iframe title="Оглавление курса по продукту ТИК" data-src="articles/index.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase-section" data-group="product" aria-labelledby="product-title">
+      <header class="section-heading">
+        <span class="section-number">02</span>
+        <div>
+          <h2 id="product-title">Товарные методички</h2>
+          <p>Шесть реальных глав курса: от карты продукта до защиты, ремонта и футляров.</p>
+        </div>
+      </header>
+
+      <div class="screen-grid">
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">03</span>
+            <div>
+              <h3>Карта продукта</h3>
+              <p>Функции узлов и место 12 товарных групп в одной системе.</p>
+              <code>articles/01-product-map.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружается глава 01…</div>
+            <iframe title="Методичка 01: карта продукта ТИК" data-src="articles/01-product-map.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+          </div>
+        </article>
+
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">04</span>
+            <div>
+              <h3>ППУ, ППМ и ВУС</h3>
+              <p>Сравнение систем без ложной взаимозаменяемости.</p>
+              <code>articles/02-insulation-systems.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружается глава 02…</div>
+            <iframe title="Методичка 02: ППУ, ППМ и ВУС" data-src="articles/02-insulation-systems.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+          </div>
+        </article>
+
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">05</span>
+            <div>
+              <h3>Фасонные изделия и компенсация</h3>
+              <p>Повороты, ветвление, опоры и управление перемещениями трассы.</p>
+              <code>articles/03-fittings-supports-compensation.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружается глава 03…</div>
+            <iframe title="Методичка 03: фасонные изделия, опоры и компенсация" data-src="articles/03-fittings-supports-compensation.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+          </div>
+        </article>
+
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">06</span>
+            <div>
+              <h3>КЗС и монтаж стыка</h3>
+              <p>Три восстанавливаемые функции стыка и границы обещаний менеджера.</p>
+              <code>articles/04-kzs-joint.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружается глава 04…</div>
+            <iframe title="Методичка 04: КЗС и монтаж стыка" data-src="articles/04-kzs-joint.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+          </div>
+        </article>
+
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">07</span>
+            <div>
+              <h3>СОДК</h3>
+              <p>Проводники, держатели, терминалы и контроль состояния изоляции.</p>
+              <code>articles/05-sodk.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружается глава 05…</div>
+            <iframe title="Методичка 05: СОДК" data-src="articles/05-sodk.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+          </div>
+        </article>
+
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">08</span>
+            <div>
+              <h3>Защита, ремонт и футляры</h3>
+              <p>Скорлупы, термоусадка, ВУС-ленты и механическая защита.</p>
+              <code>articles/06-protection-repair.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружается глава 06…</div>
+            <iframe title="Методичка 06: защита, ремонт и футляры" data-src="articles/06-protection-repair.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase-section" data-group="sales" aria-labelledby="sales-title">
+      <header class="section-heading">
+        <span class="section-number">03</span>
+        <div>
+          <h2 id="sales-title">Процесс продаж</h2>
+          <p>Единый рабочий маршрут менеджера от входящего обращения до повторной продажи.</p>
+        </div>
+      </header>
+
+      <div class="screen-grid screen-grid--single">
+        <article class="screen" data-screen>
+          <header class="screen__head">
+            <span class="screen__index">09</span>
+            <div>
+              <h3>Регламенты отдела продаж</h3>
+              <p>Двенадцать этапов, роли, SLA, шаблоны и ежедневный контроль.</p>
+              <code>sales-regulations/index.html</code>
+            </div>
+            <button class="screen__reset" type="button">Сбросить</button>
+          </header>
+          <div class="screen__meta"><span class="screen__size">1280 × 800</span><span>живой экран</span></div>
+          <div class="screen__viewport" data-viewport-shell>
+            <div class="screen__placeholder">Загружаются регламенты продаж…</div>
+            <iframe title="Регламенты отдела продаж ТИК" data-src="sales-regulations/index.html" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-popups"></iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="showcase-footer">
+    <div class="wrap footer-layout">
+      <p><strong>Учебный центр ТИК</strong><br>Витрина использует только уже опубликованные учебные страницы и не подключается к CRM.</p>
+      <a href="index.html">Вернуться в товарный справочник →</a>
+    </div>
+  </footer>
+</body>
+</html>
